@@ -1,0 +1,17 @@
+title: Rubin Observatory 2026 ED138 images and catalogs
+site_url: https://prompt-products.lsst.io/products/2026-ED138/index.html
+date: 2026-12-15
+abstract: |-
+  The release of the Rubin Observatory LSSTCam data covering 2026 ED138, a
+  trans-Neptunian object found in Rubin's 2026 observations, is available for
+  Rubin data rights holders to study it with the original pixels and catalogs.
+  It holds every LSSTCam image the object falls on, the single-visit source
+  catalogs around its track, the observation metadata needed to tell where Rubin
+  looked and how deep, and the astrometry and photometry submitted to the Minor
+  Planet Center (MPC). All files are in standard Rubin formats: a Butler export
+  that imports into any Butler repository, and Parquet tables.
+instrument_doi: 10.71929/rubin/2571927
+description_paper: 10.48550/arXiv.2610.38693
+product_size: Approximately 24GB and 1428 files
+doi: 10.71929/rubin/17431220
+osti_id: 17431220
