@@ -1,11 +1,11 @@
 title: Vera C. Rubin Observatory Prompt Products
-site_url: https://prompt-products.lsst.io
+site_url: https://prompt-products.lsst.io/
 date: 2026-02-24
 abstract: |-
   Data products produced by prompt and daily processing of images obtained in
   the Legacy Survey of Space and Time.  These include realtime alerts sent to
-  community alert brokers, newly-discovered Solar System Objects reported to
-  the Minor Planet Center, processed visit and difference images, and source
+  community alert brokers, newly-discovered Solar System Objects reported to the
+  Minor Planet Center, processed visit and difference images, and source
   catalogs.  Prompt Products are not a static single data release but
   continually grow throughout the ten-year LSST survey.
 instrument_doi: 10.71929/rubin/2571927
@@ -20,5 +20,51 @@ dataset_types:
     doi: 10.71929/rubin/3020139
     osti_id: 3020139
     format: application/avro
+- abstract: |-
+    Derived properties for transient and variable objects detected in
+    difference images.
+  path: products/catalogs/dia_object.html
+  tap:
+    name: DiaObject
+    doi: 10.71929/rubin/17431205
+    osti_id: 17431205
+- abstract: Measurements for sources detected in difference images.
+  path: products/catalogs/dia_source.html
+  tap:
+    name: DiaSource
+    doi: 10.71929/rubin/17431206
+    osti_id: 17431206
+- abstract: |-
+    Forced measurements in visit and difference images, at the coordinates of
+    all DIA objects.
+  path: products/catalogs/dia_forced_source.html
+  tap:
+    name: DiaForcedSource
+    doi: 10.71929/rubin/17431207
+    osti_id: 17431207
+- abstract: |-
+    Per-object properties of the Solar System objects with Rubin observations
+    accepted by the Minor Planet Center (MPC).
+  path: products/catalogs/ss_object.html
+  tap:
+    name: SSObject
+    doi: 10.71929/rubin/17431208
+    osti_id: 17431208
+- abstract: |-
+    Rubin's observations of Solar System objects accepted by the Minor Planet
+    Center (MPC), each with the measurement it was submitted from.
+  path: products/catalogs/ss_observation.html
+  tap:
+    name: SSObservation
+    doi: 10.71929/rubin/17431209
+    osti_id: 17431209
+- abstract: |-
+    Known Solar System objects predicted near each DiaSource, and predictions
+    that matched no DiaSource.
+  path: products/catalogs/nearby_sso.html
+  tap:
+    name: NearbySSO
+    doi: 10.71929/rubin/17431210
+    osti_id: 17431210
 doi: 10.71929/rubin/3020138
 osti_id: 3020138
