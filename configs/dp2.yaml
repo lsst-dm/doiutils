@@ -273,11 +273,15 @@ dataset_types:
   path: products/calibrations/index.html
   butler:
     name: calibrations
+    doi: 10.71929/rubin/17431192
+    osti_id: 17431192
     count: 24595
 - abstract: Unprocessed images from the LSST Camera.
   path: products/images/raw_exposure.html
   butler:
     name: raw
+    doi: 10.71929/rubin/17431193
+    osti_id: 17431193
     count: 5339820
     format: application/fits
 - abstract: |-
@@ -286,12 +290,16 @@ dataset_types:
   path: products/images/visit_image.html
   butler:
     name: visit_image
+    doi: 10.71929/rubin/17431194
+    osti_id: 17431194
     count: 4988654
     format: application/fits
 - abstract: Images created by subtracting a template image from a visit image.
   path: products/images/difference_image.html
   butler:
     name: difference_image
+    doi: 10.71929/rubin/17431195
+    osti_id: 17431195
     count: 3552364
     format: application/fits
 - abstract: |-
@@ -301,6 +309,8 @@ dataset_types:
   path: products/images/template_coadd.html
   butler:
     name: template_coadd
+    doi: 10.71929/rubin/17431196
+    osti_id: 17431196
     count: 890585
     format: application/fits
 doi: 10.71929/rubin/3382528
