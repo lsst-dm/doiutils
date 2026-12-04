@@ -105,6 +105,7 @@ authors:
 relationships:
   IsOriginalFormOf:
   - 10.48550/arXiv.2610.22613
+  - 10.3847/1538-4365/aeb5ed
   IsCitedBy:
   - 10.71929/rubin/2570536
   - 10.71929/rubin/2571480

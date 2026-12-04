@@ -1,0 +1,12 @@
+title:
+handle: SMTN-005
+site_url: https://smtn-005.lsst.io/
+date: 2016-05-20
+abstract: |-
+  Using the all-sky camera, see how often it is cloudy and if the current
+  all-sky camera is capable of building transparency maps.
+authors:
+- yoachimp
+relationships:
+  IsOriginalFormOf:
+  - 10.5281/zenodo.51968
