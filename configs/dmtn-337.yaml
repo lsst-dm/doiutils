@@ -1,0 +1,32 @@
+title: Performance of Machine-Learned Reliability Scoring for Image Differencing
+handle: DMTN-337
+site_url: https://dmtn-337.lsst.io/
+date: 2026-07-23
+abstract: |-
+  This document summarizes the status of the Machine Learning Reliability model
+  (also known as "Real/Bogus") for the LSST alerts stream. The model associates
+  to each Difference Image Analysis (DIA) detection a reliability [0-1] score designed to
+  measure the likelihood of the veracity of the detection, i.e., astrophysical
+  source (1) vs artifact (0). This manuscript documents the architecture and
+  performance of each model version, including specific performance
+  characteristics, identified weaknesses and failure modes, mitigation
+  strategies, and details of the training set.
+doi: 10.71929/rubin/17432016
+osti_id: 17432016
+authors:
+- acerocuellart
+- biancofb
+- sanchezbo
+- sakom
+- bellme
+relationships:
+  Cites:
+  - 10.1051/0004-6361/202245591
+  - 10.1093/mnras/stv2009
+  - 10.3847/1538-3881/ae38d8
+  - 10.48550/arXiv.1912.01703
+  - 10.48550/arXiv.2101.04855
+  - 10.71929/rubin/2570536
+  - 10.71929/rubin/2587200
+  - 10.71929/rubin/2997858
+  - 10.71929/rubin/3377440
