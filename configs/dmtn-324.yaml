@@ -1,0 +1,21 @@
+title: "Early astrometric residuals characterization of LSSTCam: Atmospheric turbulences and static sensor effect"
+handle: DMTN-324
+site_url: https://dmtn-324.lsst.io/
+date: 2025-09-29
+abstract: |-
+  Using on sky data from 2025 from LSSTCam, an analysis of astrometric residuals
+  output is done. As expected, Astrometric residuals are dominated by
+  atmospheric turbulences. Once the contribution of the turbulence is removed by
+  modeling it with anisotropic Gaussian process, effect at the sensor level is
+  compute to characterize static astrometric defect.
+doi: 10.71929/rubin/17432198
+osti_id: 17432198
+authors:
+- saundersc
+- legetp
+relationships:
+  Cites:
+  - 10.1051/0004-6361/202140463
+  - 10.3847/1538-3881/ac0722
+  - 10.3847/1538-4357/ab042c
+  - 10.71929/rubin/2583846
