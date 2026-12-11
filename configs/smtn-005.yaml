@@ -1,12 +1,18 @@
-title:
+title: Cloud Statistics via All-Sky Camera For Rubin Observatory
 handle: SMTN-005
 site_url: https://smtn-005.lsst.io/
 date: 2016-05-20
 abstract: |-
-  Using the all-sky camera, see how often it is cloudy and if the current
-  all-sky camera is capable of building transparency maps.
+  Using the all-sky camera, see how often it is cloudy and if the current all-
+  sky camera is capable of building transparency maps for use with the Rubin
+  Observatory scheduler.
+doi: 10.71929/rubin/17432291
+osti_id: 17432291
 authors:
 - yoachimp
 relationships:
   IsOriginalFormOf:
   - 10.5281/zenodo.51968
+  Cites:
+  - 10.3847/1538-4357/ac7c74
+  - 10.3847/1538-3881/aafece
