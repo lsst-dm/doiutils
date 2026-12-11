@@ -3,15 +3,342 @@ handle: RTN-115
 site_url: https://rtn-115.lsst.io/
 date: 2026-03-17
 abstract: |-
-  We present Rubin Data Preview 2 (DP2), the second data preview from the NSF-
-  DOE Vera C. Rubin Observatory.
+  We present Rubin Data Preview 2 (DP2), the second data preview from the NSF-DOE
+  Vera C. Rubin Observatory. DP2 is based on observations taken with the LSSTCam
+  on the Simonyi Survey Telescope at Cerro Pachón, Chile, between 2025-04-25 and
+  2026-01-07 during both the on-sky commissioning campaign and early operations
+  period. DP2 includes raw and calibrated single-epoch images, difference images,
+  coadds, catalogs, and ancillary data products. The footprint comprises the
+  Science Validation (SV) wide-area survey, five Deep Drilling Fields (DDFs),
+  small fields from the Rubin First Look campaign (Trifid and Lagoon nebulae,
+  Prawn nebula, M49, and the New Horizons field), and the wider early operations
+  area. Fields were imaged in up to six bands (ugrizy), and coadds cover about
+  3000 sq deg. Early operations data are coadded where they overlap the
+  commissioning footprint; outside it they provide single-epoch images only,
+  extending the total DP2 footprint to about 15,000 sq deg. The median PSF FWHM
+  over all visit images in all bands is 1.17 arcsec, ranging from 1.11 arcsec
+  in i band to 1.31 arcsec in u band. In the deepest 300 sq deg of the SV survey,
+  median coadded 5 sigma point-source depths are u=24.27, g=25.00, r=24.84,
+  i=24.75, z=24.03, and y=22.85 (AB). In COSMOS, the deepest of the DDFs they
+  are u=25.87, g=26.84, r=26.51, i=26.09, z=25.15, and y=23.81 (AB). Median
+  photometric repeatability is 5.9-7.1 mmag in gri and 5.8-9.1 mmag in uzy and
+  median astrometric solutions agree with Gaia DR3 to within 2mas for 85% of
+  tracts. DP2 is about 430TB, contains ~790 million distinct astrophysical
+  objects, of which 299,343 are solar system objects, and is available to Rubin
+  data rights holders via the Rubin Science Platform. Based on roughly a
+  five-month observing baseline, DP2's area, depth, and multiband coverage
+  support a broad range of early science investigations and demonstrate the
+  quality and performance of Rubin Observatory data.
 doi: 10.71929/rubin/3377440
 osti_id: 3377440
 authors:
 - RubinBuilderPaper
+- adelmanmccarthyj
+- alexova
+- allberyr
+- alsayyady
+- amadoj
+- andrewj
+- aravenarojasg
+- aubourge
+- axelrodts
+- banovetzj
+- bauerae
+- bechtolk
+- beckermr
+- beckervr
+- bellme
+- bernardinelliph
+- blumrd
+- boltona
+- boschjf
+- boucauda
+- boutignyd
+- bradshawa
+- bregeonj
+- bresciam
+- broughtona
+- budlonga
+- campagnej
+- canestrarir
+- caplarn
+- carlinjl
+- ceballor
+- chandlerc
+- chiangh
+- chiangj
+- choiy
+- christensenej
+- cohentanugij
+- colleonif
+- combetc
+- connollyaj
+- constanzocordovaje
+- crenshawjf
+- dagorets
+- daruichf
+- daubardg
+- douxc
+- drlicawagnera
+- ebazkiaeia
+- economouf
+- eggls
+- eigero
+- eisertl
+- englerta
+- estevesjh
+- fagreliusp
+- fanningk
+- fergusonps
+- fertea
+- fisherlevinem
+- fus
+- ganglere
+- garciaj
+- gillr
+- giroe
+- godoyr
+- gonzalezi
+- gorsuchmr
+- gowerm
+- grahamml
+- granvikm
+- guillemint
+- guinota
+- guylp
+- hernandezf
+- hernerk
+- hoblittj
+- holmanmj
+- hyunm
+- ibsena
+- irvingd
+- ivezicv
+- jeej
+- jennesst
+- jenningstc
+- jimenezmejiasd
+- johnsonas
+- jonesrl
+- juramygillesc
+- juricm
+- kahnsm
+- kalmbachb
+- kangy
+- kannawadia
+- kantorjp
+- kelkark
+- kelvinl
+- khadkan
+- kovacsg
+- krughoffks
+- kurlanderja
+- lagopja
+- laported
+- leboulchq
+- legetp
+- liangs
+- lij
+- limk
+- linh
+- luptonrh
+- lustnb
+- macarthurla
+- macbrides
+- mainettig
+- margheimsj
+- marshallp
+- marting
+- mauleng
+- mccormickj
+- megiasg
+- meisnera
+- mendozai
+- mesquitas
+- moniezm
+- moolekampfe
+- mrakovcick
+- muellerf
+- mullaneyjr
+- napierk
+- nourbakhshe
+- olsenk
+- omullanew
+- ordenesi
+- paia
+- pattersonmt
+- pavlovicms
+- penak
+- petersonjr
+- plazasa
+- ramelm
+- ranabhata
+- rawlsml
+- reeds
+- reilka
+- reuterma
+- riotvj
+- robinsonje
+- rodeghierog
+- roodmana
+- rosignolil
+- roucellec
+- rykoffe
+- sanchezbo
+- sanmartimd
+- saundersc
+- schalktl
+- sedaghatn
+- shugarta
+- sickj
+- silvac
+- slaterct
+- smartbm
+- stalderb
+- straussma
+- suberlakc
+- sullivanis
+- swinbankjd
+- tapiad
+- tarantoa
+- taranuds
+- thayerjg
+- thomass
+- thorntonaj
+- tsait
+- tuckerdl
+- tysonja
+- urbachek
+- utsumiy
+- voutsinass
+- wardc
+- watersc
+- williamscc
+- willmanb
+- yannyb
+- yoachimp
+- zhangt
+- zhouc
+- zilkovad
 relationships:
   Describes:
   - 10.71929/rubin/3382528
+  Cites:
+  - 10.1016/j.ascom.2016.02.003
+  - 10.1016/j.ascom.2018.07.001
+  - 10.1016/j.icarus.2010.04.003
+  - 10.1017/pasa.2019.27
+  - 10.1038/s41586-020-2649-2
+  - 10.1038/s41592-019-0686-2
+  - 10.1051/0004-6361/201322068
+  - 10.1051/0004-6361/201935508
+  - 10.1051/0004-6361/202140463
+  - 10.1051/0004-6361/202243709
+  - 10.1051/0004-6361/202245407
+  - 10.1051/0004-6361/202554586
+  - 10.1051/0004-6361/202554610
+  - 10.1051/0004-6361/202554619
+  - 10.1051/0004-6361/202555799
+  - 10.1051/0004-6361:20066601
+  - 10.1051/aas:2000331
+  - 10.1086/150317
+  - 10.1086/158003
+  - 10.1086/160817
+  - 10.1086/18230110.1086/182253
+  - 10.1086/190669
+  - 10.1086/305984
+  - 10.1086/382245
+  - 10.1086/421365
+  - 10.1086/427976
+  - 10.1088/0004-6256/150/5/150
+  - 10.1088/1538-3873/aa6c55
+  - 10.1088/1538-3873/ad3aa2
+  - 10.1088/1748-0221/10/05/C05032
+  - 10.1088/1748-0221/12/05/C05015
+  - 10.1093/mnras/staa3679
+  - 10.1093/mnras/stv1130
+  - 10.1093/mnras/sty2219
+  - 10.1093/pasj/psab122
+  - 10.1093/pasj/psx080
+  - 10.1093/pasj/psz103
+  - 10.1109/MCSE.2007.55
+  - 10.1117/1.JATIS.11.1.011209
+  - 10.1117/12.2312684
+  - 10.1117/12.2561132
+  - 10.1117/12.2629569
+  - 10.1117/12.2630184
+  - 10.1117/12.3018005
+  - 10.1117/12.3019266
+  - 10.1117/12.3102964
+  - 10.1117/12.3104048
+  - 10.1117/12.366388
+  - 10.1117/12.830599
+  - 10.1145/2063348.2063364
+  - 10.11578/rubin/dc.20250909.20
+  - 10.1364/AO.54.009045
+  - 10.26624/XCPI7375
+  - 10.33232/001c.132299
+  - 10.3847/1538-3881/aa9f22
+  - 10.3847/1538-3881/aabc4f
+  - 10.3847/1538-3881/aafece
+  - 10.3847/1538-3881/ac0722
+  - 10.3847/1538-3881/add3ec
+  - 10.3847/1538-3881/ade435
+  - 10.3847/1538-3881/ae521f
+  - 10.3847/1538-4357/ab042c
+  - 10.3847/1538-4357/abb595
+  - 10.3847/1538-4357/ac7c74
+  - 10.3847/1538-4357/ad6cdc
+  - 10.3847/1538-4365/ab929e
+  - 10.3847/1538-4365/abd62c
+  - 10.3847/1538-4365/ac3e72
+  - 10.3847/1538-4365/aeb5ed
+  - 10.48550/arXiv.1612.05560
+  - 10.48550/arXiv.2111.15030
+  - 10.48550/arXiv.2202.05719
+  - 10.48550/arXiv.2303.03313
+  - 10.48550/arXiv.2305.01695
+  - 10.48550/arXiv.2407.01771
+  - 10.48550/arXiv.2501.00544
+  - 10.48550/arXiv.2606.31822
+  - 10.5281/zenodo.13985198
+  - 10.5479/ADS/bib/2015ivoa.spec.1223D
+  - 10.5479/ADS/bib/2017ivoa.spec.0509L
+  - 10.5479/ADS/bib/2017ivoa.spec.0517B
+  - 10.5479/ADS/bib/2017ivoa.spec.0519F
+  - 10.5479/ADS/bib/2019ivoa.spec.0927D
+  - 10.71929/rubin/17432016
+  - 10.71929/rubin/17432058
+  - 10.71929/rubin/17432198
+  - 10.71929/rubin/17432213
+  - 10.71929/rubin/17432251
+  - 10.71929/RUBIN/2561361
+  - 10.71929/RUBIN/2570308
+  - 10.71929/rubin/2570536
+  - 10.71929/rubin/2570545
+  - 10.71929/rubin/2571927
+  - 10.71929/rubin/2583441
+  - 10.71929/rubin/2583688
+  - 10.71929/rubin/2583846
+  - 10.71929/rubin/2583848
+  - 10.71929/rubin/2583849
+  - 10.71929/rubin/2583850
+  - 10.71929/rubin/2584019
+  - 10.71929/rubin/2584021
+  - 10.71929/rubin/2584108
+  - 10.71929/rubin/2584276
+  - 10.71929/rubin/2585249
+  - 10.71929/rubin/2585402
+  - 10.71929/rubin/2586490
+  - 10.71929/rubin/2587242
+  - 10.71929/rubin/2997867
+  - 10.71929/rubin/3377440
+  - 10.71929/rubin/3395070
+  - 10.71929/rubin/3398709
+  - 10.71929/rubin/3399537
+  - 10.71929/rubin/3399549
+  - 10.71929/rubin/3408482
+  - 10.71929/rubin/3488007
   IsCitedBy:
   - 10.71929/rubin/2570545
   - 10.71929/rubin/3399546
