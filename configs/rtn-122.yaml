@@ -1,0 +1,20 @@
+title: Rubin Observatory Early Operations On-sky Performance
+handle: RTN-122
+site_url: https://rtn-122.lsst.io/
+date: 2026-06-03
+abstract: |-
+  This report summarizes the demonstrated on-sky performance delivered by the
+  Vera C. Rubin Observatory during the Early Operations system optimization
+  period. We provide summary statistics and data visualizations for (1) the on-
+  sky utilization and effective survey speed and (2) delivered image quality and
+  estimated instrument contribution to delivered image quality during pre-LSST
+  observations.
+doi: 10.71929/rubin/17432213
+osti_id: 17432213
+authors:
+- RubinBuilderPaper
+relationships:
+  Cites:
+  - 10.3847/1538-4357/ab042c
+  - 10.71929/rubin/2584021
+  - 10.71929/rubin/2586436
