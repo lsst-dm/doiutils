@@ -14,6 +14,7 @@
 from __future__ import annotations
 
 import datetime
+import io
 import os.path
 
 import pydantic
@@ -199,3 +200,33 @@ def test_record_creation() -> None:
     # No related identifiers.
     assert raw.related_identifiers is None
     assert raw.site_url, "https://dp1.lsst.io/products/images/raw_exposure.html"
+
+
+def test_standalone_release() -> None:
+    """A data release with no component datasets is a single DOI."""
+    yaml_text = """\
+title: Standalone Dataset
+site_url: https://example.test/standalone/
+date: 2026-01-01
+abstract: A dataset with no component datasets.
+instrument_doi: 10.71929/rubin/9999
+product_size: 10 files
+"""
+    config = DataReleaseConfig.from_yaml_fh(io.StringIO(yaml_text))
+    assert config.dataset_types == []
+
+    records = make_records(config)
+    assert list(records) == [None]
+    assert records[None].title == "Standalone Dataset"
+    assert records[None].product_size == "10 files"
+
+    # An unspecified dataset_types is not written back out.
+    config.doi = "10.71929/rubin/1000"
+    config.osti_id = 1000
+    output = io.StringIO()
+    config.write_yaml_fh(output)
+    assert "dataset_types" not in output.getvalue()
+    output.seek(0)
+    assert DataReleaseConfig.from_yaml_fh(output) == config
+
+    assert list(make_bibtex_entries(config)) == ["dataset"]

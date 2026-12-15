@@ -23,7 +23,7 @@ from functools import cached_property
 from typing import IO, Self
 
 import elinkapi
-from pydantic import AfterValidator, AnyHttpUrl, BaseModel, field_serializer, model_validator
+from pydantic import AfterValidator, AnyHttpUrl, BaseModel, Field, field_serializer, model_validator
 
 from ._constants import FUNDING_ORGANIZATIONS, IDENTIFIERS, LOCATION, ORGANIZATION_AUTHORS, SUBJECT_CATEGORY
 from ._utils import check_self_reference, strip_newlines
@@ -208,9 +208,10 @@ class DataReleaseConfig(BaseModel):
     """Descriptive text to use in the product size part of the DOI record.
     Can be free text. Will not appear in the abstract.
     """
-    dataset_types: list[DataReleaseDatasetType]
+    dataset_types: list[DataReleaseDatasetType] = Field(default_factory=list)
     """Dataset types associated with this data release that we wish to also
-    issue DOIs for.
+    issue DOIs for. Can be empty for a standalone dataset that is issued a
+    single DOI.
     """
     doi: str | None = None
     """DOI of the data release."""
@@ -290,7 +291,7 @@ class DataReleaseConfig(BaseModel):
         model = self.model_dump(exclude_unset=True)
 
         model["abstract"] = prepare_block_text_for_writing(model["abstract"])
-        for dtype in model["dataset_types"]:
+        for dtype in model.get("dataset_types", []):
             dtype["abstract"] = prepare_block_text_for_writing(dtype["abstract"], indent=6)
 
         write_to_yaml_fh(model, fh)
