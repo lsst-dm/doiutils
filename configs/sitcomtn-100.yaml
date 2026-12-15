@@ -1,0 +1,19 @@
+title: The Rapid Analysis Framework and its relationship to RubinTV
+handle: SITCOMTN-100
+site_url: https://sitcomtn-100.lsst.io/
+date: 2026-05-20
+abstract: |-
+  The Rapid Analysis Framework (RA) is the realtime processing system which runs
+  as a set of Kubernetes pods at the summit, USDF and the test stands, turning
+  raw telescope exposures into images, plots, metrics and metadata as they are
+  taken. RubinTV is the separate web frontend which displays much of that
+  output, and the two are routinely confused. This technote describes the
+  architecture and motivation of RA in detail - its work distribution model, its
+  full focal plane processing, and the various "snowflake" services which have
+  been written from scratch for it - and then describes RubinTV and the precise
+  boundary between the two systems, at the level of detail needed to understand
+  what each does and where one ends and the other begins.
+doi: 10.71929/rubin/17432251
+osti_id: 17432251
+authors:
+- fisherlevinem

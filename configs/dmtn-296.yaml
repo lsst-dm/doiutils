@@ -1,0 +1,24 @@
+title: Calculations of Image and Catalog Depth for LSST
+handle: DMTN-296
+site_url: https://dmtn-296.lsst.io/
+date: 2025-11-11
+abstract: |-
+  We describe several avenues toward assessing the depth of LSST observations
+  using source catalogs and exposure summary statistics. We validate these
+  estimates against each other, and against predicted depth estimates from the
+  LSST Operations Simulator.
+doi: 10.71929/rubin/17432058
+osti_id: 17432058
+authors:
+- drlicawagnera
+- neilsene
+- jonesrl
+- fergusonps
+relationships:
+  Cites:
+  - 10.1093/mnras/17.1.12
+  - 10.1093/mnras/staa2133
+  - 10.2172/1250877
+  - 10.3847/1538-4365/ac00b3
+  - 10.48550/arXiv.1509.00870
+  - 10.71929/rubin/3408482
